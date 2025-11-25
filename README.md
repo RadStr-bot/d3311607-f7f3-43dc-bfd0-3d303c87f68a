@@ -1,2 +1,5 @@
-# d3311607-f7f3-43dc-bfd0-3d303c87f68a
-Auto-generated repository to test Dataspecer connection
+# This repository is connected to [Dataspecer online tool](http://localhost:5174)
+
+It has associated publication repository, which can be found at the following [link](https://github.com/RadStr-bot/d3311607-f7f3-43dc-bfd0-3d303c87f68a-publication-repo).
+
+The publication repository contains generated artifacts and specifications.
